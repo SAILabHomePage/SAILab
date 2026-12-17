@@ -34,30 +34,28 @@ window.SAIL_DATA = {
      papers: ["C15", ...] → 관련 기사 아래에 논문 제목 목록 표시 */
   news: [
     // ===== 2026 =====
+
+    { date: "2026.12", cat: "Paper", star: true,
+    papers: ["C21", "C20", "C19"],
+    text: "Three papers are accepted at ICLR 2027: Rationale Content Shapes What a Detector Learns, Select What Resists Compression (with NAVER AI Lab), and Bootstrap Your Own Noise. Congratulations!" },
     { date: "2026.12", cat: "Paper",
       text: "\u201cDisentangling Channel Semantics in Vision Transformers via Token Decorrelation and Composition-Aware Modulation\u201d has been accepted to NeurIPS 2026!" },
-  
     { date: "2026.11", cat: "Talk",
       text: "Prof. Hyesong Choi gave an invited talk, \u201cMedical AI Without Manual Annotation by Clinicians: The Next Generation of Medical AI\u2014Multimodal AI That Learns from and Jointly Interprets Medical Images, Test Results, and Clinical Records,\u201d at The Catholic University of Korea, Yeouido St. Mary's Hospital." },
-  
     { date: "2026.11", cat: "Paper",
       text: "\u201cWhy AI-Assisted Security Monitoring Is Hard to Deploy\u201d is accepted at AISec 2026, the ACM Workshop on Artificial Intelligence and Security (co-located with ACM CCS). (Corresponding author)" },
     { date: "2026.11", cat: "Paper",
       text: "\u201cWhen Recovery Fails Open\u201d is accepted at AGENT-SEC 2026, the ACM CCS Workshop on Security, Privacy, and Safety of Agentic AI Systems." },
-  
     { date: "2026.10", cat: "Talk",
       text: "Prof. Hyesong Choi gave an invited talk, \u201cLearning from Corruption: Toward Efficient and Trustworthy Vision-Language Models,\u201d at the Korean Computer Vision Society (KCVS) Fall Researcher Forum, Yonsei University." },
-  
     { date: "2026.10", cat: "Talk",
       text: "Prof. Hyesong Choi gave an invited talk, \u201cBeyond Pixels: Detecting AI-Generated Images through Social Gaze Consistency,\u201d at the 3rd NEIT (Natural Sciences, Engineering, and IT) Convergence Research Seminar, Soongsil University." },
-  
     { date: "2026.09", cat: "Lab",
       text: "Hyejin Go, Sohee Kim, and Jihyeon Kim, who started as undergraduate researchers in SAIL, joined the lab as graduate students. Welcome!" },
-    
     { date: "2026.09", cat: "Paper",
       text: "Seven student-first-author manuscripts from SAIL are now under review, all with Prof. Hyesong Choi as corresponding author." },
     { date: "2026.09", cat: "Grant",
-      text: "Awarded an industry-academia R&D project (Spartan SW, Phase II) on temporally aligned audio-visual-text multimodal models for short-form music content. (PI)" },
+      text: "Awarded an industry-academia R&D project (Spartan SW, Phase II) on temporally aligned audio-visual-text multimodal models for short-form music content. (PI)" },    
     { date: "2026.09", cat: "Paper", star: true, links: ["A1", "A2", "A3", "A4", "A5", "A6", "A7"],
       papers: ["C15", "C14", "C13"],
       text: "Three papers are accepted at ECCV 2026: ECC (with Meta and UBC) and Aether (with NAVER AI Lab), both first-authored by Prof. Hyesong Choi, and a paper on unified multimodal models. Congratulations!" },
@@ -118,13 +116,13 @@ window.SAIL_DATA = {
   pillars: [
     { id: "pillar-1", name: "Efficient Vision-Language Foundation Models",
       desc: "Training, data, and deployment of VLMs with less compute",
-      homePapers: ["C18", "C15", "C14", "C13", "P13", "P12", "P10", "P9"] },
+      homePapers: ["C20", "C19", "C18", "C15", "C14", "C13", "P13", "P12", "P10", "P9"] },
     { id: "pillar-2", name: "From Perception to Action: Physical AI",
       desc: "Visual RL, 3D perception, and VLA models for robots and driving",
       homePapers: ["C10", "J5", "J3", "C8", "C5", "C4"] },
     { id: "pillar-3", name: "Trustworthy and Secure AI",
       desc: "Deepfake detection, agent security, and auditing of LLMs",
-      homePapers: ["C17", "C16", "C12", "P8", "P11", "P7", "P6", "P5"] }
+      homePapers: ["C21", "C17", "C16", "C12", "P8", "P7", "P6", "P5"] }
   ],
 
   /* ---------- Publications (교수님 최신 CV 번호) ----------
@@ -134,6 +132,19 @@ window.SAIL_DATA = {
      links.paper: 논문 주소 → Home 카드에 PDF 버튼 자동 생성 (arXiv abs 주소는 PDF로 자동 변환) */
   publications: [
     // ----- Conference -----
+    { id: "C21", group: "conf", tag: "ICLR", top: true, year: 2027, area: "3-A",
+      title: "Rationale Content Shapes What a Detector Learns: Controlled Supervision for Person-Centric AI-Image Forensics",
+      authors: "_Jihyeon Kim_, _Sohee Kim_, _Soosan Lee_, and Hyesong Choi\u2020",
+      venue: "ICLR 2027" },
+    { id: "C20", group: "conf", tag: "ICLR", top: true, year: 2027, area: "1-B",
+      title: "Select What Resists Compression: Reconstruction Code Length for Label-Free Data Selection",
+      authors: "Hyesong Choi, Daeun Kim, Seungmin Baek, Taekyung Kim, Byeongho Heo, Dongbo Min, and Dongyoon Han",
+      venue: "ICLR 2027",
+      note: "Collaboration with NAVER AI Lab" },
+    { id: "C19", group: "conf", tag: "ICLR", top: true, year: 2027, area: "1-A",
+      title: "Bootstrap Your Own Noise: Denoising and Latent Prediction Cooperate Only When Noise Is Informative and Alignment Is Gated",
+      authors: "Hyesong Choi, Daeun Kim, and Dongbo Min",
+      venue: "ICLR 2027" },
     { id: "C18", group: "conf", tag: "NeurIPS", top: true, year: 2026, area: "1-A",
       title: "Disentangling Channel Semantics in Vision Transformers via Token Decorrelation and Composition-Aware Modulation",
       authors: "Daeun Kim, Hyejin Park, Hyesong Choi, and Dongbo Min",
@@ -242,10 +253,6 @@ window.SAIL_DATA = {
       title: "Deeper Is Not Better for Quantized CLIP: Early Readout Recovers Accuracy While Cutting Compute",
       authors: "_Kahyeon Nam_ and Hyesong Choi\u2020",
       venue: "arXiv:2605.26415, 2026 (under review)", links: { paper: "http://arxiv.org/abs/2605.26415" } },
-    { id: "P11", group: "student", tag: "Under review", year: 2026, area: "3-A",
-      title: "Rationale Content Shapes What a Detector Learns: Controlled Supervision for Person-Centric AI-Image Forensics",
-      authors: "_Jihyeon Kim_, _Sohee Kim_, _Soosan Lee_, and Hyesong Choi\u2020",
-      venue: "Under review, 2026" },
     { id: "P10", group: "student", tag: "arXiv", year: 2026, area: "1-C",
       title: "The Price of a Merge Is Paid in Depth: A Tight, Label-Free Bound on Token Merging in Vision Transformers",
       authors: "_Semi Lee_, _Hyejin Go_, and Hyesong Choi\u2020",
@@ -274,14 +281,6 @@ window.SAIL_DATA = {
 
     // ----- 묶음 2 (First-author and collaborative work) -----
     // CV의 P3(Disentangling Channel Semantics)는 C18과 같은 논문이라 넣지 않음
-    { id: "P4", group: "collab", tag: "Under review", year: 2026, area: "1-B",
-      title: "Select What Resists Compression: Reconstruction Code Length for Label-Free Data Selection",
-      authors: "Hyesong Choi, Daeun Kim, Seungmin Baek, Taekyung Kim, Byeongho Heo, Dongbo Min, and Dongyoon Han",
-      venue: "Under review, 2026" },
-    { id: "P2", group: "collab", tag: "Under review", year: 2026, area: "1-A",
-      title: "Bootstrap Your Own Noise: Denoising and Latent Prediction Cooperate Only When Noise Is Informative and Alignment Is Gated",
-      authors: "Hyesong Choi, Daeun Kim, and Dongbo Min",
-      venue: "Under review, 2026" },
     { id: "P1", group: "collab", tag: "Preprint", year: 2025, area: "3-C",
       title: "Student-Guided Teacher Adaptation for Robust Adversarial Distillation",
       authors: "Hyejin Park, Hyesong Choi, and Dongbo Min",
